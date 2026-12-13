@@ -1,0 +1,13 @@
+.footer-text {
+  text-align: center;
+  color: #6a737d !important;
+}
+
+.dark-mode {
+  color: white !important;
+}
+
+.footer-div {
+  margin-top: 2rem;
+  padding-bottom: 1rem;
+}

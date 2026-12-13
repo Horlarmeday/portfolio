@@ -1,0 +1,45 @@
+.dev-icons {
+  padding-left: 0;
+  list-style: none;
+  font-size: 3rem;
+  margin-bottom: 0px;
+  margin-top: 0px;
+  text-align: center;
+}
+
+.software-skill-inline {
+  display: inline-block;
+  margin-right: 20px;
+  margin-bottom: 20px;
+  text-align: center;
+  vertical-align: top;
+}
+
+.software-skill-icon {
+  display: block;
+  width: 3rem;
+  height: 3rem;
+  margin: 0 auto;
+  background-color: #6a737d;
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+  -webkit-mask-position: center;
+  mask-position: center;
+  -webkit-mask-size: contain;
+  mask-size: contain;
+  transition: background-color 0.2s ease-in-out;
+}
+
+.software-skill-inline:hover .software-skill-icon {
+  background-color: #645beb;
+}
+
+.software-skill-inline > p {
+  color: #6a737d;
+  font-size: 10px;
+  margin: 6px 0 0;
+}
+
+.software-skill-inline:hover > p {
+  color: #645beb;
+}
